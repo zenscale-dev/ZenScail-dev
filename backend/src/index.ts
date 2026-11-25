@@ -1,5 +1,5 @@
 import express from "express"
-
+import {cfg} from '../src/config'
 const app = express()
 
 app.use(express.json())
@@ -7,6 +7,6 @@ app.use(express.json())
 app.get("/",(req,res)=>{
     res.json({msg:"hello welcome"})
 })
-app.listen(4000,()=>{
-    console.log("server is running at the port 4000")
+app.listen(cfg.port,()=>{
+    console.log(`server is running at the port ${cfg.port}`)
 })
