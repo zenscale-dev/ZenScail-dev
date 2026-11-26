@@ -5,7 +5,7 @@ function need(name:string):string{
  if(!value) throw new Error(`env is missing ${name}`)
    return value
 }
-
+// env checking file
 export const cfg = {
     port:Number(process.env.port??4000)
 }
