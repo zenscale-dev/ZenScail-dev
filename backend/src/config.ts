@@ -7,5 +7,7 @@ function need(name:string):string{
 }
 
 export const cfg = {
-    port:Number(process.env.port??4000)
+    port:Number(process.env.port??4000),
+    mongoUri:need("MONGO_URI")
+    
 }
