@@ -8,7 +8,8 @@ function need(name: string): string {
     return value;
 }
 
+// env checking file
 export const cfg = {
-    port: Number(process.env.port ?? 3000),
+    port: Number(process.env.port ?? 4000),
     mongoUri: need("MONGO_URI")
 };
