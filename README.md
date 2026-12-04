@@ -1,5 +1,5 @@
 
-## Zenscail Dev
+## Zenscail Dev renamed to zenscail
 
 Approval-gated email + calendar agent (capstone). Read tools run freely; write tools only create hash-bound proposals that the user approves, then the backend executes and verifies against Gmail/Calendar.
 
