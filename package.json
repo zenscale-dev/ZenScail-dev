@@ -1,6 +1,8 @@
 {
+  "name": "zenscail",
   "private": true,
   "workspaces": [
-    "backend"
+    "backend",
+    "frontend"
   ]
 }

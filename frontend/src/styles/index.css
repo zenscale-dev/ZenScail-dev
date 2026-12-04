@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+/* placeholder tokens until the design samples land */
+@theme {
+  --color-surface: oklch(1 0 0);
+  --color-content: oklch(0.21 0 0);
+}
