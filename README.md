@@ -1,4 +1,4 @@
-# ZenScail
+# Zenscail
 
 ![Status: early development](https://img.shields.io/badge/status-early%20development-orange)
 ![Node.js 20.19+ or 22.12+](https://img.shields.io/badge/Node.js-20.19%2B%20%7C%2022.12%2B-339933?logo=nodedotjs&logoColor=white)
