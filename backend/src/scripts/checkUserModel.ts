@@ -28,3 +28,5 @@ console.log("good: two users with no identities can coexist");
 
 await User.deleteMany({ email: { $in: emails } });
 await mongoose.disconnect();
+
+//script is working well
