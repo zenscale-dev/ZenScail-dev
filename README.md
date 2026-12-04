@@ -281,7 +281,7 @@ Work happens on branches cut from `develop`, such as `shashank/frontend`. Pull r
 
 | Name | GitHub |
 | --- | --- |
-| Shashank (project lead) | [shash-hq](https://github.com/shash-hq) |
+| Shashank | [shash-hq](https://github.com/shash-hq) |
 | Harshit Kumar | [Harshit1224556](https://github.com/Harshit1224556) |
 | Ayush Raj | [ayushajeet](https://github.com/ayushajeet) |
 | Yoga Nand Roy | [Yoganand2004](https://github.com/Yoganand2004) |
